@@ -4,6 +4,7 @@ import cam1 from '../assets/images/cam1.webp'
 import cam2 from '../assets/images/cam2.webp'
 import cam3 from '../assets/images/cam3.webp'
 import { T } from '../i18n/LanguageContext'
+import { Link } from '../router'
 
 const scenes = [cam0, cam1, cam2, cam3]
 
@@ -31,9 +32,9 @@ export default function Hero() {
         />
       </h1>
       <div>
-        <a className="btn" href="#company">
-          <T en="Discover CIE SARL ↓" fr="Découvrir CIE SARL ↓" />
-        </a>
+        <Link className="btn" to="/company">
+          <T en="Discover CIE SARL →" fr="Découvrir CIE SARL →" />
+        </Link>
       </div>
       <div className="rail">
         <div className="steps">
