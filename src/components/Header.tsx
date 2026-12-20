@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import brand from '../assets/images/brand.svg'
 import { T, useLanguage } from '../i18n/LanguageContext'
+import { Link } from '../router'
 
 export default function Header() {
   const { language, toggle } = useLanguage()
@@ -8,25 +9,25 @@ export default function Header() {
 
   return (
     <header>
-      <a href="#top">
+      <Link to="/">
         <img src={brand} alt="CIE SARL" />
-      </a>
+      </Link>
       <nav id="links" className={open ? 'open' : undefined} onClick={() => setOpen(false)}>
-        <a href="#company">
+        <Link to="/company">
           <T en="Company" fr="Entreprise" />
-        </a>
-        <a href="#minerals">
+        </Link>
+        <Link to="/production">
           <T en="Production" fr="Production" />
-        </a>
-        <a href="#scope">
+        </Link>
+        <Link to="/focus">
           <T en="Our focus" fr="Régions" />
-        </a>
-        <a href="#values">
+        </Link>
+        <Link to="/responsibility">
           <T en="Responsibility" fr="Engagements" />
-        </a>
-        <a href="#partner" className="btn">
+        </Link>
+        <Link to="/partner" className="btn">
           <T en="Partner with us ↗" fr="Partenariats ↗" />
-        </a>
+        </Link>
       </nav>
       <div className="ctrl">
         <button id="lang" onClick={toggle}>
