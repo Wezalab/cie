@@ -13,6 +13,9 @@ export default function Header() {
         <img src={brand} alt="CIE SARL" />
       </Link>
       <nav id="links" className={open ? 'open' : undefined} onClick={() => setOpen(false)}>
+        <Link to="/">
+          <T en="Home" fr="Accueil" />
+        </Link>
         <Link to="/company">
           <T en="Company" fr="Entreprise" />
         </Link>
