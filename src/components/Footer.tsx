@@ -5,9 +5,9 @@ export default function Footer() {
     <footer>
       <b>© CIE SARL</b>
       <a href="https://www.innovative-engineers.africa">www.innovative-engineers.africa</a>
-      <a href="#top">
+      <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
         <T en="Back to top ↑" fr="Haut de page ↑" />
-      </a>
+      </button>
       <small>
         <T
           en="AI-generated images illustrate mining themes and do not document CIE sites, personnel or equipment."
